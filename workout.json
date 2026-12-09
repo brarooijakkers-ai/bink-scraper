@@ -6,18 +6,18 @@
         "ingeschreven": true,
         "tijd": "18:30 - 19:30",
         "type": "WOD",
-        "deelnemers": "14/14",
-        "wachtlijst": true,
-        "wachtlijst_plek": "1",
-        "wachtlijst_totaal": "1"
+        "deelnemers": "10/14",
+        "wachtlijst": false,
+        "wachtlijst_plek": "?",
+        "wachtlijst_totaal": "?"
     },
     "rooster_vandaag": [
         {
             "tijd": "18:30 - 19:30",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "14/14",
-            "status": "Jij staat op Wachtlijst"
+            "deelnemers": "10/14",
+            "status": "Jij bent Ingeschreven"
         }
     ],
     "dag_morgen": "Donderdag",
@@ -42,7 +42,7 @@
             "tijd": "07:15 - 08:15",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "5/14",
+            "deelnemers": "6/14",
             "status": "Open"
         },
         {
@@ -154,7 +154,7 @@
             "tijd": "19:30 - 20:30",
             "type": "FUNCTIONALBODYBUILDING",
             "zaal": "Zaal 2",
-            "deelnemers": "8/11",
+            "deelnemers": "9/11",
             "status": "Open"
         },
         {
@@ -190,7 +190,7 @@
                     "tijd": "07:15 - 08:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "4/16",
+                    "deelnemers": "5/16",
                     "status": "Open"
                 },
                 {
@@ -430,7 +430,7 @@
                     "tijd": "09:15 - 10:00",
                     "type": "OUTSIDE WOD",
                     "zaal": "Buiten",
-                    "deelnemers": "11/14",
+                    "deelnemers": "10/14",
                     "status": "Open"
                 },
                 {
@@ -493,7 +493,7 @@
                     "tijd": "12:15 - 13:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "2/16",
+                    "deelnemers": "3/16",
                     "status": "Open"
                 },
                 {
@@ -557,7 +557,7 @@
             "lessen": []
         }
     ],
-    "last_success": "2026-12-09T14:48:46",
+    "last_success": "2026-12-09T17:04:43",
     "deja_vu": {
         "datum": "02-09-2026",
         "gelijkenis": 60,
