@@ -1,7 +1,7 @@
 {
-    "datum": "18-12-2026",
-    "dag": "Vrijdag",
-    "workout": "Strength:\n\nemom 12min: 2 hang power cleans, 1 push jerk\n\nWOD:\n4 rounds\n15 toes to bar\n10 cleans\n5 shoulder to overhead 60/45kg\nrest 1min\ntimecap 20min",
+    "datum": "19-12-2026",
+    "dag": "Zaterdag",
+    "workout": "WOD:\namrap 15min\n200m run\n200/175m row\n40 double unders\nAccessory work:\n\n2 sets of 30 banded hamstring curls/ 60sec wallsit",
     "status_vandaag": {
         "ingeschreven": false,
         "tijd": "",
@@ -13,162 +13,92 @@
     },
     "rooster_vandaag": [
         {
-            "tijd": "07:00 - 09:00",
+            "tijd": "09:15 - 10:00",
             "type": "OPENGYM",
-            "zaal": "Zaal 2",
-            "deelnemers": "2/6",
-            "status": "Open"
-        },
-        {
-            "tijd": "07:15 - 08:15",
-            "type": "WOD",
-            "zaal": "Zaal 1",
-            "deelnemers": "8/16",
-            "status": "Open"
-        },
-        {
-            "tijd": "08:15 - 09:15",
-            "type": "OPENGYM",
-            "zaal": "Zaal 1",
-            "deelnemers": "0/10",
-            "status": "Open"
-        },
-        {
-            "tijd": "09:00 - 11:00",
-            "type": "OPENGYM",
-            "zaal": "Zaal 2",
-            "deelnemers": "3/6",
+            "zaal": "Buiten",
+            "deelnemers": "0/6",
             "status": "Open"
         },
         {
             "tijd": "09:15 - 10:15",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "14/16",
+            "deelnemers": "16/16",
             "status": "Open"
         },
         {
-            "tijd": "10:30 - 11:45",
+            "tijd": "09:15 - 10:15",
+            "type": "OLY LIFTING",
+            "zaal": "Zaal 2",
+            "deelnemers": "9/9",
+            "status": "Open"
+        },
+        {
+            "tijd": "10:15 - 11:00",
+            "type": "OPENGYM",
+            "zaal": "Buiten",
+            "deelnemers": "0/6",
+            "status": "Open"
+        },
+        {
+            "tijd": "10:15 - 11:15",
+            "type": "WOD",
+            "zaal": "Zaal 1",
+            "deelnemers": "16/16",
+            "status": "Open"
+        },
+        {
+            "tijd": "10:15 - 11:15",
+            "type": "OLY LIFTING",
+            "zaal": "Zaal 2",
+            "deelnemers": "8/9",
+            "status": "Open"
+        },
+        {
+            "tijd": "11:15 - 12:00",
+            "type": "FUNDAMENTALS",
+            "zaal": "Zaal 1",
+            "deelnemers": "6/14",
+            "status": "Open"
+        },
+        {
+            "tijd": "11:15 - 12:15",
+            "type": "OLY LIFTING",
+            "zaal": "Zaal 2",
+            "deelnemers": "9/9",
+            "status": "Open"
+        },
+        {
+            "tijd": "12:15 - 13:00",
+            "type": "METCON",
+            "zaal": "Zaal 2",
+            "deelnemers": "9/9",
+            "status": "Open"
+        },
+        {
+            "tijd": "12:15 - 14:00",
             "type": "OPENGYM",
             "zaal": "Zaal 1",
             "deelnemers": "0/10",
             "status": "Open"
         },
         {
-            "tijd": "11:00 - 12:00",
-            "type": "OPENGYM",
-            "zaal": "Zaal 2",
-            "deelnemers": "0/6",
-            "status": "Open"
-        },
-        {
-            "tijd": "12:00 - 13:00",
-            "type": "WOD",
-            "zaal": "Zaal 1",
-            "deelnemers": "14/16",
-            "status": "Open"
-        },
-        {
-            "tijd": "12:00 - 13:00",
-            "type": "GYMNASTICS",
-            "zaal": "Zaal 2",
-            "deelnemers": "8/8",
-            "status": "Open"
-        },
-        {
-            "tijd": "13:00 - 15:00",
-            "type": "OPENGYM",
-            "zaal": "Zaal 2",
-            "deelnemers": "3/6",
-            "status": "Open"
-        },
-        {
-            "tijd": "13:15 - 15:15",
-            "type": "OPENGYM",
-            "zaal": "Zaal 1",
-            "deelnemers": "1/13",
-            "status": "Open"
-        },
-        {
-            "tijd": "15:00 - 16:15",
-            "type": "OPENGYM",
-            "zaal": "Zaal 2",
-            "deelnemers": "1/6",
-            "status": "Open"
-        },
-        {
-            "tijd": "15:30 - 16:30",
-            "type": "WOD",
-            "zaal": "Zaal 1",
-            "deelnemers": "4/14",
-            "status": "Open"
-        },
-        {
-            "tijd": "16:30 - 17:15",
-            "type": "KIDS",
-            "zaal": "Zaal 2",
-            "deelnemers": "2/10",
-            "status": "Open"
-        },
-        {
-            "tijd": "16:30 - 17:30",
-            "type": "WOD",
-            "zaal": "Zaal 1",
-            "deelnemers": "7/14",
-            "status": "Open"
-        },
-        {
-            "tijd": "17:30 - 18:15",
-            "type": "METCON",
-            "zaal": "Zaal 2",
-            "deelnemers": "4/9",
-            "status": "Open"
-        },
-        {
-            "tijd": "17:30 - 18:30",
-            "type": "WOD",
-            "zaal": "Zaal 1",
-            "deelnemers": "8/14",
-            "status": "Open"
-        },
-        {
-            "tijd": "18:30 - 19:15",
-            "type": "FUNDAMENTALS",
-            "zaal": "Zaal 1",
-            "deelnemers": "2/14",
-            "status": "Open"
-        },
-        {
-            "tijd": "18:30 - 19:30",
-            "type": "FUNCTIONALBODYBUILDING",
-            "zaal": "Zaal 2",
-            "deelnemers": "5/11",
-            "status": "Open"
-        },
-        {
-            "tijd": "19:30 - 20:15",
-            "type": "HYROX FUNDAMENTALS",
-            "zaal": "Zaal 1",
-            "deelnemers": "6/14",
-            "status": "Open"
-        },
-        {
-            "tijd": "19:30 - 20:15",
+            "tijd": "13:00 - 14:00",
             "type": "OPENGYM",
             "zaal": "Zaal 2",
             "deelnemers": "0/6",
             "status": "Open"
         }
     ],
-    "dag_morgen": "Zaterdag",
+    "dag_morgen": "Zondag",
     "status_morgen": {
         "ingeschreven": true,
         "tijd": "10:15 - 11:15",
         "type": "WOD",
         "deelnemers": "16/16",
         "wachtlijst": true,
-        "wachtlijst_plek": "4",
-        "wachtlijst_totaal": "4"
+        "wachtlijst_plek": "3",
+        "wachtlijst_totaal": "3"
     },
     "rooster_morgen": [
         {
@@ -179,100 +109,7 @@
             "status": "Jij staat op Wachtlijst"
         }
     ],
-    "rooster_deze_week": [
-        {
-            "dag": "Zondag",
-            "dag_en": "sunday",
-            "datum": "20-12-2026",
-            "week": "current",
-            "lessen": [
-                {
-                    "tijd": "09:15 - 09:45",
-                    "type": "KIDS",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "4/10",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "09:15 - 10:00",
-                    "type": "OUTSIDE WOD",
-                    "zaal": "Buiten",
-                    "deelnemers": "13/14",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "09:15 - 10:15",
-                    "type": "WOD",
-                    "zaal": "Zaal 1",
-                    "deelnemers": "16/16",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "09:45 - 10:30",
-                    "type": "KIDS",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "2/10",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "10:15 - 11:00",
-                    "type": "OUTSIDE WOD",
-                    "zaal": "Buiten",
-                    "deelnemers": "0/14",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "10:15 - 11:15",
-                    "type": "WOD",
-                    "zaal": "Zaal 1",
-                    "deelnemers": "16/16",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "10:30 - 11:15",
-                    "type": "TEENS",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "2/10",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "11:15 - 12:00",
-                    "type": "FUNDAMENTALS",
-                    "zaal": "Zaal 1",
-                    "deelnemers": "2/14",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "11:15 - 12:15",
-                    "type": "HYROX",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "9/9",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "12:15 - 13:00",
-                    "type": "BASIC OLY LIFTING",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "0/9",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "12:15 - 13:15",
-                    "type": "WOD",
-                    "zaal": "Zaal 1",
-                    "deelnemers": "6/16",
-                    "status": "Open"
-                },
-                {
-                    "tijd": "13:00 - 14:00",
-                    "type": "OPENGYM",
-                    "zaal": "Zaal 2",
-                    "deelnemers": "0/6",
-                    "status": "Open"
-                }
-            ]
-        }
-    ],
+    "rooster_deze_week": [],
     "rooster_week": [
         {
             "dag": "Maandag",
@@ -953,10 +790,10 @@
             ]
         }
     ],
-    "last_success": "2026-12-18T21:58:03",
+    "last_success": "2026-12-19T01:16:32",
     "deja_vu": {
-        "datum": "02-12-2026",
-        "gelijkenis": 68,
+        "datum": "03-12-2026",
+        "gelijkenis": 72,
         "soort": "lijkt op"
     }
 }
