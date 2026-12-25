@@ -41,7 +41,7 @@
             "tijd": "11:45 - 12:45",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "26/34",
+            "deelnemers": "24/34",
             "status": "Open"
         }
     ],
@@ -63,7 +63,7 @@
                     "tijd": "09:15 - 10:00",
                     "type": "OUTSIDE WOD",
                     "zaal": "Buiten",
-                    "deelnemers": "8/14",
+                    "deelnemers": "10/14",
                     "status": "Open"
                 },
                 {
@@ -84,7 +84,7 @@
                     "tijd": "10:15 - 11:00",
                     "type": "OUTSIDE WOD",
                     "zaal": "Buiten",
-                    "deelnemers": "1/14",
+                    "deelnemers": "2/14",
                     "status": "Open"
                 },
                 {
@@ -105,7 +105,7 @@
                     "tijd": "11:15 - 12:00",
                     "type": "FUNDAMENTALS",
                     "zaal": "Zaal 1",
-                    "deelnemers": "3/14",
+                    "deelnemers": "4/14",
                     "status": "Open"
                 },
                 {
@@ -190,6 +190,5 @@
             "lessen": []
         }
     ],
-    "last_success": "2026-12-25T06:42:23",
-    "last_alert": "2026-12-25T14:19:16"
+    "last_success": "2026-12-25T20:37:55"
 }
