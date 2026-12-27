@@ -140,7 +140,7 @@
             "tijd": "09:15 - 10:15",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "10/14",
+            "deelnemers": "13/14",
             "status": "Open"
         },
         {
@@ -161,7 +161,7 @@
             "tijd": "12:00 - 13:00",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "7/14",
+            "deelnemers": "9/14",
             "status": "Open"
         },
         {
@@ -266,14 +266,14 @@
             "tijd": "19:30 - 20:15",
             "type": "METCON",
             "zaal": "Zaal 2",
-            "deelnemers": "2/9",
+            "deelnemers": "4/9",
             "status": "Open"
         },
         {
             "tijd": "20:30 - 21:30",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "0/14",
+            "deelnemers": "2/14",
             "status": "Open"
         },
         {
@@ -324,7 +324,7 @@
                     "tijd": "09:15 - 10:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "10/14",
+                    "deelnemers": "13/14",
                     "status": "Open"
                 },
                 {
@@ -345,7 +345,7 @@
                     "tijd": "12:00 - 13:00",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "7/14",
+                    "deelnemers": "9/14",
                     "status": "Open"
                 },
                 {
@@ -450,14 +450,14 @@
                     "tijd": "19:30 - 20:15",
                     "type": "METCON",
                     "zaal": "Zaal 2",
-                    "deelnemers": "2/9",
+                    "deelnemers": "4/9",
                     "status": "Open"
                 },
                 {
                     "tijd": "20:30 - 21:30",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "0/14",
+                    "deelnemers": "2/14",
                     "status": "Open"
                 },
                 {
@@ -507,7 +507,7 @@
                     "tijd": "09:15 - 10:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "4/14",
+                    "deelnemers": "6/14",
                     "status": "Open"
                 },
                 {
@@ -577,7 +577,7 @@
                     "tijd": "18:30 - 19:30",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "2/14",
+                    "deelnemers": "3/14",
                     "status": "Open"
                 },
                 {
@@ -591,7 +591,7 @@
                     "tijd": "19:30 - 20:30",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "4/14",
+                    "deelnemers": "5/14",
                     "status": "Open"
                 },
                 {
@@ -655,7 +655,7 @@
                     "tijd": "09:15 - 10:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "8/14",
+                    "deelnemers": "9/14",
                     "status": "Open"
                 },
                 {
@@ -718,7 +718,7 @@
                     "tijd": "16:30 - 17:15",
                     "type": "HYROX FUNDAMENTALS",
                     "zaal": "Zaal 1",
-                    "deelnemers": "4/14",
+                    "deelnemers": "5/14",
                     "status": "Open"
                 },
                 {
@@ -810,7 +810,7 @@
                     "tijd": "09:15 - 10:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "26/40",
+                    "deelnemers": "27/40",
                     "status": "Open"
                 },
                 {
@@ -824,7 +824,7 @@
                     "tijd": "10:15 - 11:15",
                     "type": "WOD",
                     "zaal": "Zaal 1",
-                    "deelnemers": "13/40",
+                    "deelnemers": "14/40",
                     "status": "Open"
                 },
                 {
@@ -902,7 +902,7 @@
                     "tijd": "12:15 - 13:00",
                     "type": "METCON",
                     "zaal": "Zaal 2",
-                    "deelnemers": "8/9",
+                    "deelnemers": "6/9",
                     "status": "Open"
                 },
                 {
@@ -931,7 +931,7 @@
                     "tijd": "09:15 - 10:00",
                     "type": "OUTSIDE WOD",
                     "zaal": "Buiten",
-                    "deelnemers": "7/14",
+                    "deelnemers": "9/14",
                     "status": "Open"
                 },
                 {
@@ -1007,7 +1007,7 @@
             ]
         }
     ],
-    "last_success": "2026-12-27T16:56:16",
+    "last_success": "2026-12-27T21:29:08",
     "deja_vu": {
         "datum": "27-08-2026",
         "gelijkenis": 68,
