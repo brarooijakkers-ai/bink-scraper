@@ -17,7 +17,7 @@
         "ingeschreven": true,
         "tijd": "10:15 - 11:15",
         "type": "WOD",
-        "deelnemers": "13/16",
+        "deelnemers": "16/16",
         "wachtlijst": false,
         "wachtlijst_plek": "?",
         "wachtlijst_totaal": "?"
@@ -27,7 +27,7 @@
             "tijd": "10:15 - 11:15",
             "type": "WOD",
             "zaal": "Zaal 1",
-            "deelnemers": "13/16",
+            "deelnemers": "16/16",
             "status": "Jij bent Ingeschreven"
         }
     ],
@@ -99,11 +99,10 @@
             "lessen": []
         }
     ],
-    "last_success": "2027-01-01T01:05:10",
+    "last_success": "2027-01-01T17:30:06",
     "deja_vu": {
         "datum": "25-12-2026",
         "gelijkenis": 70,
         "soort": "lijkt op"
-    },
-    "last_alert": "2027-01-01T08:58:19"
+    }
 }
