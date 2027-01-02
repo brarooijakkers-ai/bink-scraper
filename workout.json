@@ -1,19 +1,8 @@
 {
-    "datum": "01-01-2027",
-    "dag": "Vrijdag",
-    "workout": "WOD:\nHappy New Year\n\nBox is closed today",
+    "datum": "02-01-2027",
+    "dag": "Zaterdag",
+    "workout": "WOD:\ncf open 2026 remix\n10-20-30-40\nwallballs\nlateral burpees over the bar\n--\n60m overhead lunges\n--\n5 rounds\n10 cleans 60/42.5kg\n10 chest to bar\n--\n60m overhead lunges\n--\n2 rounds\n50 box jump overs\n50 db snatches 1x db 22.5/15kg\nremaining time\nmax ring muslce uos or burpee chest to bar",
     "status_vandaag": {
-        "ingeschreven": false,
-        "tijd": "",
-        "type": "",
-        "deelnemers": "",
-        "wachtlijst": false,
-        "wachtlijst_plek": "?",
-        "wachtlijst_totaal": "?"
-    },
-    "rooster_vandaag": [],
-    "dag_morgen": "Zaterdag",
-    "status_morgen": {
         "ingeschreven": true,
         "tijd": "10:15 - 11:15",
         "type": "WOD",
@@ -22,7 +11,7 @@
         "wachtlijst_plek": "?",
         "wachtlijst_totaal": "?"
     },
-    "rooster_morgen": [
+    "rooster_vandaag": [
         {
             "tijd": "10:15 - 11:15",
             "type": "WOD",
@@ -31,23 +20,26 @@
             "status": "Jij bent Ingeschreven"
         }
     ],
-    "rooster_deze_week": [
+    "dag_morgen": "Zondag",
+    "status_morgen": {
+        "ingeschreven": true,
+        "tijd": "10:15 - 11:15",
+        "type": "WOD",
+        "deelnemers": "16/16",
+        "wachtlijst": true,
+        "wachtlijst_plek": "3",
+        "wachtlijst_totaal": "5"
+    },
+    "rooster_morgen": [
         {
-            "dag": "Zondag",
-            "dag_en": "sunday",
-            "datum": "03-01-2027",
-            "week": "current",
-            "lessen": [
-                {
-                    "tijd": "10:15 - 11:15",
-                    "type": "WOD",
-                    "zaal": "Zaal 1",
-                    "deelnemers": "16/16",
-                    "status": "Jij staat op Wachtlijst"
-                }
-            ]
+            "tijd": "10:15 - 11:15",
+            "type": "WOD",
+            "zaal": "Zaal 1",
+            "deelnemers": "16/16",
+            "status": "Jij staat op Wachtlijst"
         }
     ],
+    "rooster_deze_week": [],
     "rooster_week": [
         {
             "dag": "Maandag",
@@ -99,10 +91,5 @@
             "lessen": []
         }
     ],
-    "last_success": "2027-01-01T23:36:23",
-    "deja_vu": {
-        "datum": "25-12-2026",
-        "gelijkenis": 70,
-        "soort": "lijkt op"
-    }
+    "last_success": "2027-01-02T04:10:24"
 }
